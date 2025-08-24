@@ -6,6 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		3CD138382C4FEB99DD8FA833 /* Pods_Spotify_RoastMe.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 26FA27ADF49E0575F39C598B /* Pods_Spotify_RoastMe.framework */; };
+		73DDBDAA2AE65CBA98309702 /* Pods_Spotify_RoastMeTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C469E17CCC25F3C8CFC9E6A3 /* Pods_Spotify_RoastMeTests.framework */; };
+		7864428379815FB25A43B5B8 /* Pods_Spotify_RoastMe_Spotify_RoastMeUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D5DEEFAB000DDDBC457F4C43 /* Pods_Spotify_RoastMe_Spotify_RoastMeUITests.framework */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		4849E6332E5BBD6A008179B6 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -24,9 +30,18 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		13F3E1C0DD8734B54334782B /* Pods-Spotify RoastMe-Spotify RoastMeUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Spotify RoastMe-Spotify RoastMeUITests.debug.xcconfig"; path = "Target Support Files/Pods-Spotify RoastMe-Spotify RoastMeUITests/Pods-Spotify RoastMe-Spotify RoastMeUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		26FA27ADF49E0575F39C598B /* Pods_Spotify_RoastMe.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Spotify_RoastMe.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		4849E6212E5BBD68008179B6 /* Spotify RoastMe.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Spotify RoastMe.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		4849E6322E5BBD6A008179B6 /* Spotify RoastMeTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Spotify RoastMeTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		4849E63C2E5BBD6A008179B6 /* Spotify RoastMeUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Spotify RoastMeUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		523D5CE0F5104B25D17363E5 /* Pods-Spotify RoastMe-Spotify RoastMeUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Spotify RoastMe-Spotify RoastMeUITests.release.xcconfig"; path = "Target Support Files/Pods-Spotify RoastMe-Spotify RoastMeUITests/Pods-Spotify RoastMe-Spotify RoastMeUITests.release.xcconfig"; sourceTree = "<group>"; };
+		726C0DCCB9FCB69C1584BDE5 /* Pods-Spotify RoastMe.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Spotify RoastMe.release.xcconfig"; path = "Target Support Files/Pods-Spotify RoastMe/Pods-Spotify RoastMe.release.xcconfig"; sourceTree = "<group>"; };
+		9AD1237D3AA3195CFDED8EE5 /* Pods-Spotify RoastMe.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Spotify RoastMe.debug.xcconfig"; path = "Target Support Files/Pods-Spotify RoastMe/Pods-Spotify RoastMe.debug.xcconfig"; sourceTree = "<group>"; };
+		BD57B474B64F83DC71A3384B /* Pods-Spotify RoastMeTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Spotify RoastMeTests.release.xcconfig"; path = "Target Support Files/Pods-Spotify RoastMeTests/Pods-Spotify RoastMeTests.release.xcconfig"; sourceTree = "<group>"; };
+		C469E17CCC25F3C8CFC9E6A3 /* Pods_Spotify_RoastMeTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Spotify_RoastMeTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		D5DEEFAB000DDDBC457F4C43 /* Pods_Spotify_RoastMe_Spotify_RoastMeUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Spotify_RoastMe_Spotify_RoastMeUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		F5D7623863D6BC65F843D2E8 /* Pods-Spotify RoastMeTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Spotify RoastMeTests.debug.xcconfig"; path = "Target Support Files/Pods-Spotify RoastMeTests/Pods-Spotify RoastMeTests.debug.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -50,11 +65,15 @@
 		};
 		4849E6352E5BBD6A008179B6 /* Spotify RoastMeTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+			);
 			path = "Spotify RoastMeTests";
 			sourceTree = "<group>";
 		};
 		4849E63F2E5BBD6A008179B6 /* Spotify RoastMeUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+			);
 			path = "Spotify RoastMeUITests";
 			sourceTree = "<group>";
 		};
@@ -65,6 +84,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3CD138382C4FEB99DD8FA833 /* Pods_Spotify_RoastMe.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -72,6 +92,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				73DDBDAA2AE65CBA98309702 /* Pods_Spotify_RoastMeTests.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -79,12 +100,23 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				7864428379815FB25A43B5B8 /* Pods_Spotify_RoastMe_Spotify_RoastMeUITests.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		1FBBF1EB8D25410B7E55507A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				26FA27ADF49E0575F39C598B /* Pods_Spotify_RoastMe.framework */,
+				D5DEEFAB000DDDBC457F4C43 /* Pods_Spotify_RoastMe_Spotify_RoastMeUITests.framework */,
+				C469E17CCC25F3C8CFC9E6A3 /* Pods_Spotify_RoastMeTests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		4849E6182E5BBD68008179B6 = {
 			isa = PBXGroup;
 			children = (
@@ -92,6 +124,8 @@
 				4849E6352E5BBD6A008179B6 /* Spotify RoastMeTests */,
 				4849E63F2E5BBD6A008179B6 /* Spotify RoastMeUITests */,
 				4849E6222E5BBD68008179B6 /* Products */,
+				C7597D71C1EAEEFF0B1BDF1A /* Pods */,
+				1FBBF1EB8D25410B7E55507A /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -105,6 +139,20 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		C7597D71C1EAEEFF0B1BDF1A /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				9AD1237D3AA3195CFDED8EE5 /* Pods-Spotify RoastMe.debug.xcconfig */,
+				726C0DCCB9FCB69C1584BDE5 /* Pods-Spotify RoastMe.release.xcconfig */,
+				13F3E1C0DD8734B54334782B /* Pods-Spotify RoastMe-Spotify RoastMeUITests.debug.xcconfig */,
+				523D5CE0F5104B25D17363E5 /* Pods-Spotify RoastMe-Spotify RoastMeUITests.release.xcconfig */,
+				F5D7623863D6BC65F843D2E8 /* Pods-Spotify RoastMeTests.debug.xcconfig */,
+				BD57B474B64F83DC71A3384B /* Pods-Spotify RoastMeTests.release.xcconfig */,
+			);
+			name = Pods;
+			path = Pods;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -112,6 +160,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 4849E6452E5BBD6A008179B6 /* Build configuration list for PBXNativeTarget "Spotify RoastMe" */;
 			buildPhases = (
+				F9FDB635169F99296EE326D9 /* [CP] Check Pods Manifest.lock */,
 				4849E61D2E5BBD68008179B6 /* Sources */,
 				4849E61E2E5BBD68008179B6 /* Frameworks */,
 				4849E61F2E5BBD68008179B6 /* Resources */,
@@ -124,8 +173,6 @@
 				4849E6232E5BBD68008179B6 /* Spotify RoastMe */,
 			);
 			name = "Spotify RoastMe";
-			packageProductDependencies = (
-			);
 			productName = "Spotify RoastMe";
 			productReference = 4849E6212E5BBD68008179B6 /* Spotify RoastMe.app */;
 			productType = "com.apple.product-type.application";
@@ -134,6 +181,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 4849E64A2E5BBD6A008179B6 /* Build configuration list for PBXNativeTarget "Spotify RoastMeTests" */;
 			buildPhases = (
+				58F2891A1077627DF9A80D54 /* [CP] Check Pods Manifest.lock */,
 				4849E62E2E5BBD6A008179B6 /* Sources */,
 				4849E62F2E5BBD6A008179B6 /* Frameworks */,
 				4849E6302E5BBD6A008179B6 /* Resources */,
@@ -147,8 +195,6 @@
 				4849E6352E5BBD6A008179B6 /* Spotify RoastMeTests */,
 			);
 			name = "Spotify RoastMeTests";
-			packageProductDependencies = (
-			);
 			productName = "Spotify RoastMeTests";
 			productReference = 4849E6322E5BBD6A008179B6 /* Spotify RoastMeTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
@@ -157,6 +203,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 4849E64D2E5BBD6A008179B6 /* Build configuration list for PBXNativeTarget "Spotify RoastMeUITests" */;
 			buildPhases = (
+				B928C4C1A4F3F6925A263EDC /* [CP] Check Pods Manifest.lock */,
 				4849E6382E5BBD6A008179B6 /* Sources */,
 				4849E6392E5BBD6A008179B6 /* Frameworks */,
 				4849E63A2E5BBD6A008179B6 /* Resources */,
@@ -170,8 +217,6 @@
 				4849E63F2E5BBD6A008179B6 /* Spotify RoastMeUITests */,
 			);
 			name = "Spotify RoastMeUITests";
-			packageProductDependencies = (
-			);
 			productName = "Spotify RoastMeUITests";
 			productReference = 4849E63C2E5BBD6A008179B6 /* Spotify RoastMeUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
@@ -244,6 +289,75 @@
 		};
 /* End PBXResourcesBuildPhase section */
 
+/* Begin PBXShellScriptBuildPhase section */
+		58F2891A1077627DF9A80D54 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Spotify RoastMeTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		B928C4C1A4F3F6925A263EDC /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Spotify RoastMe-Spotify RoastMeUITests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		F9FDB635169F99296EE326D9 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Spotify RoastMe-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
 /* Begin PBXSourcesBuildPhase section */
 		4849E61D2E5BBD68008179B6 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
@@ -284,6 +398,7 @@
 /* Begin XCBuildConfiguration section */
 		4849E6462E5BBD6A008179B6 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 9AD1237D3AA3195CFDED8EE5 /* Pods-Spotify RoastMe.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -314,6 +429,7 @@
 		};
 		4849E6472E5BBD6A008179B6 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 726C0DCCB9FCB69C1584BDE5 /* Pods-Spotify RoastMe.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -465,6 +581,7 @@
 		};
 		4849E64B2E5BBD6A008179B6 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = F5D7623863D6BC65F843D2E8 /* Pods-Spotify RoastMeTests.debug.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
@@ -484,6 +601,7 @@
 		};
 		4849E64C2E5BBD6A008179B6 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = BD57B474B64F83DC71A3384B /* Pods-Spotify RoastMeTests.release.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
@@ -503,6 +621,7 @@
 		};
 		4849E64E2E5BBD6A008179B6 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 13F3E1C0DD8734B54334782B /* Pods-Spotify RoastMe-Spotify RoastMeUITests.debug.xcconfig */;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
@@ -520,6 +639,7 @@
 		};
 		4849E64F2E5BBD6A008179B6 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 523D5CE0F5104B25D17363E5 /* Pods-Spotify RoastMe-Spotify RoastMeUITests.release.xcconfig */;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
